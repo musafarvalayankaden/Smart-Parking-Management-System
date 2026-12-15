@@ -1,19 +1,3 @@
-/*
-   1. Do not edit the following portion except the Student ID and Name						
-   2. Do not change the File Names.								
-   3. Do not add multiple files.										
-   4. When Compiled automatically by the server any program with SYNTAX ERRORS will be awarded ZERO (0) marks
-   5. Do not forget to write your Student ID and Name
-   6. If you are doing TCPIP Programming 
-   2a.c -------->  Server program					
-   2b.c -------->  Client program	
-   ---------------------------------------------------------------------------------
-   File Name : 1a.c
-
-   Student ID :v26be2m12	
-
-Name	   :musafar v			
-
 
  ***** Your Program Starts Here *****/
 #include "header.h"
