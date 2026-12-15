@@ -100,12 +100,12 @@ void vehicle_exit()
 	char name[30];
 	parking *temp=headptr;
 	printf("enter the number\n");
-	scanf("%s",name);
+	scanf("%[^\n]",name);
 	int f=0;
 	while(temp)
 	{
-		if(strcmp(name,temp->vehicle_no)==0)
-			f=1;
+		if(strcmp(name,temp->vehicle_no)==0){
+			f=1;break;
 
 		temp=temp->next;
 	}
@@ -137,7 +137,8 @@ m: printf("enter entry time:\n");
 			   printf(">>>>>>>>>>>>invalid time<<<<<<<<<<<<\n");
 			   goto m;
 		   }
-		   else{
+	   }		   
+	 else{
 			   printf(">>>>>>>>>>>>invalid time<<<<<<<<<<<<\n");
 			   goto m;
 		   }
@@ -204,13 +205,14 @@ void display_summary(){
 
 	while(temp)
 	{
-		if(temp->status==1)
+		if(temp->status==1){
 			o++;
 		if(temp->vehicle_type==1)
 			t++;
 		else if(temp->vehicle_type==2)
 			f++;
-
+		}
+		
 		temp=temp->next;
 	}
 
