@@ -89,7 +89,7 @@ void vehicle_exit()
 	while(temp)
 	{
 		if(strcmp(name,temp->vehicle_no)==0){
-			f=1;break;
+			f=1;break;}
 
 		temp=temp->next;
 	}
@@ -109,7 +109,7 @@ k:printf("enter exit date:\n");
 	  goto k;
   }
 
-m: printf("enter entry time:\n");
+m: printf("enter EXIT time:\n");
    scanf("%d %d",&temp->exit_time.hour,&temp->exit_time.minute);
    int hr=temp->exit_time.hour,min=temp->exit_time.minute;
 
