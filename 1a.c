@@ -132,9 +132,11 @@ m: printf("enter EXIT time:\n");
    temp->status=0;
 
    ///duration
-   int dh,minh;
-
-   printf("duration= hr:%d min:%d\n",temp->entry_time.hour-temp->exit_time.hour,temp->entry_time.minute-temp->exit_time.minute);
+   int dh,minh,t;
+    dh=(temp->entry_time.hour*60)+temp->entry_time.minute;
+	minh=(	temp->exit_time.hour*60)+ temp->exit_time.minute;
+   t=minh-dh;
+   printf("duration= hr:%d min:%d\n",t/60,t%60);
 
 	}
 	else
